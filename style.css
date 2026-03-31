@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(94, 113, 138);
+}
+
+.OneForAll {
+    display: inline-block;
+    background-color: rgb(67, 74, 94);
+    padding: 20px;
+    border-radius: 20px;
+    align-items: center;
+}
+
+.display {
+    background-color: rgb(107, 250, 202);
+    height: 200px;
+    width: auto;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.button {
+    font-size: 20px;
+    width: 100px;
+    padding: 20px 10px;
+    margin: 5px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.number {
+    background-color: rgb(0, 0, 0);
+}
+
+.operator {
+    background-color: rgb(0, 72, 94);
+}
+
+.equal {
+    background-color: rgb(37, 37, 37);
+}
+
+.clear {
+    background-color: rgb(138, 54, 54);
+}
+
+.flex {
+    display: flex;
+}
